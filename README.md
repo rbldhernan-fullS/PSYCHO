@@ -1,2 +1,2 @@
-# PSYCHO
-Company dedicated to AI development
+# PsychOpsAI
+Psycho + Operations + AI
